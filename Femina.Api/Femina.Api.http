@@ -1,0 +1,6 @@
+@Femina.Api_HostAddress = http://localhost:5296
+
+GET {{Femina.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
